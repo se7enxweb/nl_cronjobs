@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/nl_cronjobs",
     "description": "NL Cronjobs for Exponential: an administration tab that lists the cronjob parts of cronjob.ini, launches one in the background with a click, and shows and clears its output and error logs.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [
         "exponential",
         "exponential-legacy",
@@ -33,9 +33,10 @@
     ],
     "require": {
         "php": ">=8.0",
-        "se7enxweb/exponential-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential-extension-name": "nl_cronjobs",
         "ezpublish-legacy-extension-name": "nl_cronjobs",
         "installer-name": "nl_cronjobs"
     }
