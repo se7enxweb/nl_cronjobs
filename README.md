@@ -223,3 +223,5 @@ maintains it for Exponential.
 
 - Copyright (C) 2011 - 2014 Nicolas Lescure
 - Copyright (C) 1998 - 2026 7x
+
+**Official status:** Officially Approved for Exponential 6.
